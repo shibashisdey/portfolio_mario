@@ -1,0 +1,80 @@
+{
+  "contact": {
+    "name": "Shibashis Dey",
+    "email": "shibashis.dey5@gmail.com",
+    "phone": "+918017447627",
+    "location": "Bangalore",
+    "linkedin": "linkedin.com/in/shibashis-dey-151876213"
+  },
+  "summary": "Experienced Software Engineer with 2+ years in Java Full Stack Development in the B2B Enterprise. Skilled in Java, Spring, Hibernate, SQL, and Spring Boot, with expertise in building RESTful APIs. Committed to continuous learning and consistently determined to address technical challenges.",
+  "experience": [
+    {
+      "title": "Software Engineer",
+      "company": "CGI",
+      "location": "Bangalore",
+      "dates": "July 2023 – March 2025",
+      "bullets": [
+        "Developed and deployed scalable Java-based backend features for banking applications, ensuring seamless production implementation.",
+        "Debugged and resolved critical system issues by conducting end-to-end backtracing from UI to backend.",
+        "Optimised exception handling and bug fixes, improving code quality and system stability.",
+        "Utilized Kubernetes and Jenkins for deployment, log analysis, and debugging to streamline issue resolution.",
+        "Wrote and optimised SQL queries to ensure data accuracy and troubleshoot inconsistencies.",
+        "Created technical documentation covering API endpoints, system architecture, and troubleshooting steps.",
+        "Collaborated in Agile development, participating in sprint planning, stand-ups, and retrospectives."
+      ],
+      "technologies": ["Java", "Spring Boot", "AngularJS", "Kubernetes", "Jenkins", "SQL Developer", "Postman", "Sonar", "CAST", "Copilot"]
+    },
+    {
+      "title": "Intern",
+      "company": "Highradius",
+      "dates": "Jan 2022 – April 2022",
+      "bullets": [
+        "Trained machine learning models to analyze and process business data."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Kalinga Institute of Industrial Technology",
+      "degree": "B.Tech",
+      "gpa": "8.21 CGPA"
+    }
+  ],
+  "skills": [
+    "Java 8", "Python 3", "Spring", "Spring Boot", "Hibernate", "SQL (MySQL, Oracle)", "MongoDB", "AngularJS", "Jenkins", "Kubernetes", "Maven", "Git/GitLab", "REST APIs"
+  ],
+  "personal_projects": [
+    {
+      "title": "Student Record Management",
+      "tools": "Spring Boot, H2 database, Swagger",
+      "description": "A small CRUD application to manage student records with API documentation via Swagger."
+    },
+    {
+      "title": "Mental Health Counsellor Booking Website",
+      "tools": "Spring Boot, MySQL, MongoDB, Angular",
+      "description": "A booking platform for counselling sessions with backend APIs built in Spring Boot and frontend in Angular."
+    },
+    {
+      "title": "AI Enabled Fintech B2B Cloud Application",
+      "tools": "Python, Java Servlet, React",
+      "description": "Experimented with ML-enabled workflows for fintech B2B scenarios."
+    },
+    {
+      "title": "E-Commerce Website",
+      "tools": "HTML, CSS, JavaScript",
+      "description": "A simple front-end e-commerce prototype."
+    }
+  ],
+  "professional_projects": [
+    {
+      "title": "APS Banking (Full Stack Developer, Angular + Java)",
+      "client_summary": "Worked on the APS (All Payment System) for banking clients like National Bank of Canada, Vantage Bank, and Lunar Bank.",
+      "details": [
+        "Developed Angular-based UI and integrated it with Java Spring Boot microservices.",
+        "Handled core system changes, client-specific feature updates, bug fixing, and exception handling.",
+        "Performed log analysis using Kubernetes, managed deployments via Jenkins, and verified backend data using SQLDeveloper.",
+        "Collaborated in Agile teams to deliver high-quality, production-ready solutions on time."
+      ]
+    }
+  ]
+}

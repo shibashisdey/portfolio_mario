@@ -1,0 +1,126 @@
+/* App wide styles for the resume game */
+
+.game-root {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #88d1ff 0%, #a6e7ff 40%, #cfefff 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+.hud {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+  color: #fff;
+  z-index: 1000;
+}
+.hud .controls, .hud .title { pointer-events: auto; background: rgba(0,0,0,0.35); padding: 8px 12px; border-radius: 8px; font-weight: 600; }
+.hud .title { background: rgba(0,0,0,0.55); }
+
+.game-area {
+  flex: 1 1 auto;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.world {
+  position: relative; /* so children absolute positions are relative to the world */
+  height: 100%;
+  will-change: transform;
+}
+
+.ground-visual {
+  background: linear-gradient(180deg,#3b2818,#5b3d25);
+  height: 40px;
+  box-shadow: inset 0 -6px 10px rgba(0,0,0,0.35);
+}
+
+.player-entity {
+  transition: left 0.05s linear, top 0.05s linear;
+}
+
+.platform-entity {
+  background: linear-gradient(180deg,#6b4a2b,#805b3a);
+}
+
+.pickup-entity {
+  animation: pickup-pulse 1.2s ease-in-out infinite;
+}
+@keyframes pickup-pulse { 0% { transform: scale(1); filter: drop-shadow(0 6px 12px rgba(255,200,50,0.25)); } 50% { transform: scale(1.15); } 100% { transform: scale(1); } }
+
+/* Resume modal overlay */
+.resume-overlay {
+  position: fixed;
+  left: 0; right: 0; top: 0; bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.45);
+  z-index: 2000;
+}
+.resume-modal {
+  width: min(920px, 92vw);
+  max-height: 84vh;
+  background: linear-gradient(180deg,#ffffff,#f7fbff);
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+  padding: 18px;
+  overflow: auto;
+  border: 1px solid rgba(0,0,0,0.08);
+}
+.resume-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; }
+.resume-header h2 { text-transform: capitalize; }
+.resume-body { color:#222; }
+
+/* bottom-anchored resume panel (used for skills) */
+.resume-bottom {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  z-index: 1500;
+  display: flex;
+  justify-content: center;
+}
+.resume-bottom-inner {
+  width: min(1120px, 96%);
+  max-height: 34vh;
+  background: linear-gradient(180deg,#ffffff,#f7fbff);
+  border-radius: 10px;
+  padding: 12px 14px;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.35);
+  overflow: auto;
+  border: 1px solid rgba(0,0,0,0.06);
+}
+
+/* floating in-world note */
+.floating-note {
+  position: absolute;
+  transform: translate(-50%, 0);
+  pointer-events: auto;
+  z-index: 1200;
+}
+.floating-note-inner {
+  background: rgba(255,255,255,0.95);
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  color: #111;
+  font-size: 13px;
+  max-width: 360px;
+}
+
+/* small responsive tweaks */
+@media (max-width: 600px) {
+  .hud { flex-direction: column; gap: 8px; left: 8px; right: 8px; }
+  .resume-modal { width: 94vw; padding: 12px; }
+}
